@@ -1,0 +1,1 @@
+<p align="center">Made with :heart: by the <a href="https://www.ads.vo">vscode-icons</a> team :copyright: 2017</p>
