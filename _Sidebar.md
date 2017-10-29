@@ -1,6 +1,5 @@
 # Table of Contents
 
-* [Installation](Installation)
 * [History](History)
 * [The Team](Team)
 * [State of the extension](State)
