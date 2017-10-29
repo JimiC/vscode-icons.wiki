@@ -39,7 +39,7 @@ docker volume rm $(docker volume ls -qf dangling=true)
 
 The purpose of this image is to be run and get the artifact from building the extension.
 
-Note that the repo will be cloned directly from Github so it will be working always with the latest published version.
+Note that the repo will be cloned directly from GitHub so it will be working always with the latest published version.
 
 This image was originally created to make it easier to consume the latest version of `icon.json` file in order to build the amazing [github-vscode-icons extension](https://github.com/dderevjanik/github-vscode-icons) by [@dderevjanik](https://github.com/dderevjanik).
 

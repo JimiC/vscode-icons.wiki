@@ -1,12 +1,13 @@
 # Installation
 
-To intsall the extension just execute the following installation command:
+To install the extension just execute the following command:
 
 ```sh
 ext install vscode-icons
 ```
 
-Some people have reported that they cannot find the extension when they insert the installation command. If you're in the same position try:
+Some people have reported that they cannot find the extension when they insert the installation command.
+If you're in the same position try:
 
 ```sh
 ext install icons

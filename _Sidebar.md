@@ -1,11 +1,11 @@
-<!-- markdownlint-disable MD032 -->
-<!-- markdownlint-disable MD041 -->
+# Table of Contents
+
 * [Installation](Installation)
 * [History](History)
 * [The Team](Team)
 * [State of the extension](State)
-* [List of support file icons](ListOfFiles)
-* [List of support folder icons](ListOfFolders)
+* [List of supported file icons](ListOfFiles)
+* [List of supported folder icons](ListOfFolders)
 * [Configuration](Configuration)
 * [Project Auto-Detection](Pad)
 * [Customization](Customization)

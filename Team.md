@@ -8,4 +8,4 @@ Please, meet the team behind this extension:
 - [@JimiC](https://github.com/JimiC)
 - [@robertohuertasm](https://github.com/robertohuertasm)
 
-If you're willing to collaborate with us feel free to join our [Github repository](https://github.com/vscode-icons/vscode-icons/). :wink:
+If you're willing to collaborate with us feel free to join our [GitHub repository](https://github.com/vscode-icons/vscode-icons/). :wink:
