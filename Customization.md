@@ -8,4 +8,4 @@ Although you now have this power, we're encouraging everyone to raise an issue i
 
 But, how does this work?
 
-The extension now provides some specific commands for you to use. Let's talk first about the `presets` and then we're going to talk about how you can fine tune the extension.
+The extension now provides some specific commands for you to use. Let's talk first about the [presets](Presets) and then we're going to talk about how you can [fine tune](FineTuning) the extension.
