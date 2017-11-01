@@ -3,6 +3,7 @@
 If you feel that there's some folder icon missing, please let us know by adding a comment in issue [#650](https://github.com/vscode-icons/vscode-icons/issues/650).
 
 **Please use the provided issue template.**
+
 <!-- markdownlint-disable MD033 -->
 | Name | Folder Name | Preview Closed Dark Theme | Preview Opened Dark Theme | Preview Closed Light Theme | Preview Opened Light Theme |
 | :---: | :---: | :---: | :---: | :---: | :---: |
