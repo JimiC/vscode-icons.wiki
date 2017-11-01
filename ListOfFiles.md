@@ -43,4 +43,3 @@ If you feel that there's some icon missing, please let us know by opening an [is
 | bower | | `.bowerrc`, `bower.json` | | ![bower_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bower.svg) | |
 | buckbuild | | `.buckconfig` | | ![buckbuild_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_buckbuild.svg) | |
 | bundler | | `gemfile`, `gemfile.lock` | | ![bundler_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_bundler.svg) | |
-<!--| name | | | | ![name_dark](https://github.com/vscode-icons/vscode-icons/blob/master/icons/file_type_name.svg) | |-->
