@@ -5,6 +5,7 @@ If you feel that there's some icon missing, please let us know by opening an [is
 **Please use the provided issue template.**
 
 **Important!** Icons that are supported via a `Language ID`, require a syntax highlighting extension, that registers that `id`, to be installed, for the icon to show.
+
 <!-- markdownlint-disable MD033 -->
 | Name | Extensions | Filenames | Language IDs | Preview Dark Theme | Preview Light Theme |
 | :---: | :---: | :---: | :---: | :---: | :---: |
